@@ -4,7 +4,7 @@
 
 **Building Aryabhatt AI - an AI learning app for students**
 
-[aryabhatt-ai.pages.dev](https://aryabhatt-ai.pages.dev) · [My personal site](https://ioprashantt.pages.dev) · [Video ad agency](https://prashant-video-studio.pages.dev) · [Instagram](https://instagram.com/aryabatt.ai)
+[aryabhatt-ai.pages.dev](https://aryabhatt-ai.pages.dev) · [My personal site](https://ioprashant.in) · [Video ad agency](https://antiacreative.com) · [Instagram](https://instagram.com/aryabatt.ai)
 
 </div>
 
